@@ -147,14 +147,14 @@ https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai
 | [huanyin](#huanyin) | 🟢 可用 |
 | [lx](#lx) | 🟢 可用 |
 | [qdy](#qdy) | 🟢 可用 |
-| [xinghai](#xinghai) | 🟢 可用 |
 | [juhe](#juhe) | 🟡 异常 |
+| [xinghai](#xinghai) | 🟡 异常 |
 | [flower](#flower) | 🔴 失效 |
 | [grass](#grass) | 🔴 失效 |
 | [huibq](#huibq) | 🔴 失效 |
 | [ikun](#ikun) | 🔴 失效 |
 
-检测时间：2026-12-12 16:38（北京时间）
+检测时间：2026-12-13 14:46（北京时间）
 <!-- HEALTH-CHECK:END -->
 
 ## 数据来源
